@@ -1,3 +1,5 @@
 # devops-capstone-project
 
-Project to practice DevSecOps that is learned in previous courses> © IBM Corporation 2022. All rights reserved. <h3/>
+![Build Status](https://github.com/<OWNER>/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)
+
+A customer accounts REST API microservice built with Python, Flask, and PostgreSQL.
